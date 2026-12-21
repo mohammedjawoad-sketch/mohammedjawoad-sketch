@@ -3,7 +3,7 @@
 **ERP Implementation Lead & Functional Consultant**  
 Baghdad, Iraq · Arabic and English
 
-[Portfolio](https://mohammedjawoad.me/) · [العربية](https://mohammedjawoad.me/ar/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [Email](mailto:mohammedjawoad@gmail.com)
+[Portfolio](https://mohammedjawoad.me/) · [العربية](https://mohammedjawoad.me/ar/) · [CV (PDF)](https://mohammedjawoad.me/Mohammed-Jawoad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [Email](mailto:mohammedjawoad@gmail.com)
 
 I lead **SAP Business One** implementations across finance, procurement, inventory and manufacturing. I work with process owners to define requirements, configure workflows, migrate data and test transactions with users before go-live. I bring more than eight years in IT and ERP and about six years in finance.
 
@@ -29,7 +29,7 @@ At Al-Rafidain Group, I led SAP Business One delivery and managed the on-premise
 
 SAP Business One Service Layer, B1if, SAP HANA, SQL, Crystal Reports, React, TypeScript and Node.js. My infrastructure work covers Windows Server, Linux, virtualization, network operations, access controls, backups and disaster recovery.
 
-[ERP case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) · [SAP Business One ticket system](https://github.com/mohammedjawoad-sketch/sapb1ticketsystem) · [Portfolio source](https://github.com/mohammedjawoad-sketch/mohammedjawoad-portfolio)
+[ERP case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) · [SAP Business One ticket system](https://github.com/mohammedjawoad-sketch/sapb1ticketsystem)
 
 ## نبذة بالعربية
 
