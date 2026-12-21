@@ -3,7 +3,7 @@
 **ERP Implementation Lead | Senior SAP Business One Functional Consultant**  
 Baghdad, Iraq · Arabic and English
 
-[Portfolio](https://mohammedjawoad.me/) · [العربية](https://mohammedjawoad.me/ar/) · [ERP leadership CV](https://mohammedjawoad.me/Mohammed-Jawoad-ERP-Lead-CV.pdf) · [Supply chain CV](https://mohammedjawoad.me/Mohammed-Jawoad-SCM-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [Email](mailto:mohammedjawoad@gmail.com)
+[Portfolio](https://mohammedjawoad.me/) · [العربية](https://mohammedjawoad.me/ar/) · [CV](https://mohammedjawoad.me/cv/Mohammed-Jawoad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [Email](mailto:mohammedjawoad@gmail.com)
 
 I lead **SAP Business One (SAP B1)** implementations across finance, procurement, inventory and manufacturing. My experience spans over eight years in IT and enterprise systems, including about six years in finance.
 
