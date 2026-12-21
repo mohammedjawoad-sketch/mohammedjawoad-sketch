@@ -35,8 +35,6 @@ SAP Business One Service Layer, B1if, SAP HANA, SQL, Crystal Reports, React, Typ
 
 [ERP case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) · [SAP Business One ticket system](https://github.com/mohammedjawoad-sketch/sapb1ticketsystem)
 
-[Portfolio source](https://github.com/mohammedjawoad-sketch/mohammedjawoad-portfolio)
-
 ## نبذة بالعربية
 
 <p dir="rtl">أقود مشاريع تطبيق SAP Business One بصفتي استشارياً وظيفياً أول. في مجموعة الرافدين، قدتُ الفرق الوظيفية والتقنية المسؤولة عن التطبيق وإدارة الأنظمة. أدرتُ ورش العمل وحلّلتُ الفجوات وأعددتُ المواصفات الوظيفية، وأشرفتُ على ترحيل البيانات واختبارات القبول ومطابقة الأرصدة واتخذتُ قرار الجاهزية قبل التسليم. كما طوّرتُ سبعة تطبيقات متكاملة مع SAP.</p>
