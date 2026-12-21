@@ -1,39 +1,38 @@
-<img src="banner.png" alt="Mohammed Jawoad, SAP consultant, full-stack developer, system administrator and IT consultant" width="100%">
+# Mohammed Jawoad
 
-## Hi, I'm Mohammed Jawoad
+**ERP Implementation Lead & Functional Consultant**  
+Baghdad, Iraq · Arabic and English
 
-SAP consultant, full-stack developer, system administrator and IT consultant in Baghdad, Iraq. I implement **SAP Business One and SAP S/4HANA**, build full-stack applications around them with **React, TypeScript, Node.js and SQL**, and run the servers, networks and security they depend on. I also implement **Odoo and ERPNext**.
+[Portfolio](https://mohammedjawoad.me/) · [العربية](https://mohammedjawoad.me/ar/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [Email](mailto:mohammedjawoad@gmail.com)
 
-<p dir="rtl">استشاري SAP ومطوّر برمجيات Full-Stack ومدير أنظمة واستشاري تقنية معلومات في بغداد: أنفّذ SAP Business One و SAP S/4HANA، وأبني حولهما تطبيقات متكاملة بـ React و Node.js و SQL، وأدير الخوادم والشبكات والأمن. وأنفّذ أيضاً Odoo و ERPNext.</p>
+I lead **SAP Business One** implementations across finance, procurement, inventory and manufacturing. I work with process owners to define requirements, configure workflows, migrate data and test transactions with users before go-live. I bring more than eight years in IT and ERP and about six years in finance.
 
-**Website:** [mohammedjawoad.me](https://mohammedjawoad.me) (English and [Arabic](https://mohammedjawoad.me/ar/))
+At Al-Rafidain Group, I led SAP Business One delivery and managed the on-premises data center, security and recovery arrangements. I also built seven SAP-integrated applications for the group. The [case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) document how those applications support daily operations.
 
-- 8+ years in IT and ERP
-- 7 SAP-integrated applications built for a multi-company group
-- 54 financial reports automated on SAP HANA, with 23 of 23 closed-month checks matched to the cent
+## Selected SAP Business One work
 
-### What I do
+| Business process | What I delivered |
+| --- | --- |
+| Pharmaceutical manufacturing and distribution | At Wadi Al-Rafidain, I connected purchasing, production planning and inventory to sales through distribution partners. |
+| [Group financial reporting](https://github.com/mohammedjawoad-sketch/erp-case-studies#group-finance-manager-portal) | I automated 54 SAP HANA reports across seven companies in IQD and USD. All 23 checks matched approved month-end statements. |
+| [Fleet accounting](https://github.com/mohammedjawoad-sketch/erp-case-studies#finance-posting-portal) | I delivered Europe Car’s accounting and fleet management system. The SAP Business One Service Layer lets accountants post directly to SAP and report by fleet profit center. |
+| [Cashier and POS operations](https://github.com/mohammedjawoad-sketch/erp-case-studies#operations-and-finance-monitoring-platform) | At Al-Mosafer, I supported SAP Customer Checkout Manager and POS terminals. I replaced 27 reports with 20 bilingual workspaces for operations and finance. |
+| Branch distribution | At Al-Kahraman, I worked on stock transfers across three jewellery branches and intercompany transactions. |
 
-- **SAP Business One and S/4HANA:** consulting and implementation across finance, procurement, sales, inventory and production
-- **Full-stack development:** React and TypeScript front ends, Node.js APIs (Express, Hono, tRPC) and SQL, connected to SAP through the Service Layer and HANA
-- **System administration:** Windows Server, Linux, networking, virtualization, security, backup and disaster recovery
-- **IT consulting:** requirements, solution design, UAT, go-live and user training
-- **Financial reporting and consolidation:** multi-company, multi-currency (IQD and USD)
-- **Odoo and ERPNext:** implementation and custom Odoo modules
+## Other ERP experience
 
-### Featured
+- **Oracle Fusion Cloud SCM** — I’m a Functional & SCM Consultant at Kpod in oil and gas. I completed onboarding training and attended multiple workshops with the team. I also completed functional and SCM consulting training with Guardia, covering procurement and inventory.
+- **ERPNext** — I led Al-Qalab’s construction ERP rollout, including configuration, user acceptance testing, training and go-live support.
+- **SAP S/4HANA** — I worked as a functional consultant on a four-month implementation assignment at Noor Al-Nibras. I later began formal SAP S/4HANA implementation training with an SAP partner in 2023.
 
-- [**Website**](https://mohammedjawoad.me): projects, experience and CV, in English and Arabic
-- [**ERP case studies**](https://github.com/mohammedjawoad-sketch/erp-case-studies): seven SAP Business One applications, how they connect to SAP and what they changed
-- [**SAP B1 ticket system**](https://github.com/mohammedjawoad-sketch/sapb1ticketsystem): support tickets and tasks for SAP Business One teams
-- [**Website source**](https://github.com/mohammedjawoad-sketch/mohammedjawoad-portfolio): React, TypeScript and a WebGL2 particle engine
+## Technical experience
 
-### Tools
+SAP Business One Service Layer, B1if, SAP HANA, SQL, Crystal Reports, React, TypeScript and Node.js. My infrastructure work covers Windows Server, Linux, virtualization, network operations, access controls, backups and disaster recovery.
 
-SAP B1 10.0 on HANA, SAP S/4HANA, Service Layer, B1if, Crystal Reports, TypeScript, React, Node.js, Express, Hono, tRPC, SQL Server, PostgreSQL, Git, Docker, Windows Server, Linux, Odoo, ERPNext
+[ERP case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) · [SAP Business One ticket system](https://github.com/mohammedjawoad-sketch/sapb1ticketsystem) · [Portfolio source](https://github.com/mohammedjawoad-sketch/mohammedjawoad-portfolio)
 
-### Contact
+## نبذة بالعربية
 
-[Website](https://mohammedjawoad.me) | [LinkedIn](https://www.linkedin.com/in/mohammed-jawoad-219a75159) | [Email](mailto:mohammedjawoad@gmail.com) | [WhatsApp](https://wa.me/9647725501097)
+<p dir="rtl">أقود مشاريع تطبيق SAP Business One بصفتي استشارياً وظيفياً، وأعمل مع فرق المالية والمشتريات والمخازن والإنتاج من تحديد المتطلبات وتهيئة النظام إلى ترحيل البيانات واختبارها وبدء التشغيل. وفي مجموعة الرافدين، تولّيت أيضاً إدارة مركز البيانات وأمن الأنظمة وطوّرت سبعة تطبيقات متكاملة مع SAP.</p>
 
-Open to SAP, full-stack and system administration roles, and to consulting projects. Based in Baghdad, working on-site in Iraq and remotely.
+<p dir="rtl">أعمل حالياً استشارياً وظيفياً واستشاري سلاسل إمداد في Oracle Fusion لدى Kpod في قطاع النفط والغاز. أكملت التدريب التعريفي وشاركت في عدة ورش عمل مع فريق الشركة. كما أكملت تدريب الاستشارات الوظيفية وسلاسل الإمداد لدى Guardia، وسبق أن شاركت بصفتي استشارياً وظيفياً في تطبيق SAP S/4HANA لدى نور النبراس.</p>
