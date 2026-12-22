@@ -23,7 +23,7 @@ I built seven SAP-integrated applications and managed the group's on-premises da
 
 ## Other ERP experience
 
-- **Oracle Fusion Cloud SCM** — My current assignment is the Kpod oil and gas project, where my role is Oracle Fusion Functional & SCM Consultant. I completed onboarding training and participated in multiple workshops as part of the SCM team. I also completed functional and SCM consulting training with Guardia, covering procurement and inventory.
+- **Oracle Fusion Cloud SCM** — My current assignment is the Kpod oil and gas project, where my role is Oracle Fusion Functional & SCM Consultant. I completed onboarding training and participated in multiple workshops as a supply chain consultant. I also completed functional and SCM consulting training with Guardia, covering procurement and inventory.
 - **ERPNext** — I led Al-Qalab’s construction ERP rollout, including configuration, user acceptance testing, training and go-live support.
 - **SAP S/4HANA** — I worked as a functional consultant on a four-month implementation assignment at Noor Al-Nibras. I later began formal SAP S/4HANA implementation training with an SAP partner in 2023.
 
@@ -39,4 +39,4 @@ SAP Business One Service Layer, B1if, SAP HANA, SQL, Crystal Reports, React, Typ
 
 <p dir="rtl">أقود مشاريع تطبيق SAP Business One بصفتي استشارياً وظيفياً أول. في مجموعة الرافدين، قدتُ الفرق الوظيفية والتقنية المسؤولة عن التطبيق وإدارة الأنظمة. أدرتُ ورش العمل وحلّلتُ الفجوات وأعددتُ المواصفات الوظيفية، وأشرفتُ على ترحيل البيانات واختبارات القبول ومطابقة الأرصدة واتخذتُ قرار الجاهزية قبل التسليم. كما طوّرتُ سبعة تطبيقات متكاملة مع SAP.</p>
 
-<p dir="rtl">كُلّفت بالعمل على مشروع Kpod في قطاع النفط والغاز بصفتي استشارياً وظيفياً واستشاري سلاسل إمداد في Oracle Fusion. أكملت التدريب التعريفي وشاركت في عدة ورش عمل مع فريق المشروع. كما أكملت تدريب الاستشارات الوظيفية وسلاسل الإمداد لدى Guardia، وسبق أن شاركت بصفتي استشارياً وظيفياً في تطبيق SAP S/4HANA لدى نور النبراس.</p>
+<p dir="rtl">كُلّفت بالعمل على مشروع Kpod في قطاع النفط والغاز بصفتي استشارياً وظيفياً واستشاري سلاسل إمداد في Oracle Fusion. أكملت التدريب التعريفي وشاركت في عدة ورش عمل بصفتي استشاري سلاسل إمداد. كما أكملت تدريب الاستشارات الوظيفية وسلاسل الإمداد لدى Guardia، وسبق أن شاركت بصفتي استشارياً وظيفياً في تطبيق SAP S/4HANA لدى نور النبراس.</p>
