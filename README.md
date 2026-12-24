@@ -14,16 +14,12 @@ I worked with department heads to connect production plans with material supply,
 
 عملتُ مع مديري الأقسام لربط خطط الإنتاج بتوريد المواد وتتبّع الدفعات والتوزيع. وحوّلتُ إعداد 54 تقريراً مالياً لسبع شركات إلى عملية آلية وطابقتُها مع القوائم المعتمدة قبل التسليم.
 
-**Three examples to inspect**
+## Implementation case studies · دراسات حالة من مشاريع التطبيق
 
-- [Planning and batch traceability](https://github.com/mohammedjawoad-sketch/erp-case-studies#smart-enterprise-workspace) — Which plan reserved the material?
-- [Group finance](https://github.com/mohammedjawoad-sketch/erp-case-studies#group-finance-manager-portal) — Can Finance reproduce a reported total?
-- [Supplier payments](https://github.com/mohammedjawoad-sketch/erp-case-studies#ap-payment-approval-portal) — Was the approved amount applied to the intended invoices?
-
-**نماذج من عملي**
-
-- [التخطيط وتتبّع الدفعات](https://mohammedjawoad.me/ar/field-notes/production-shortage/) · أي خطة حجزت المواد؟
-- [تقارير المجموعة](https://mohammedjawoad.me/ar/field-notes/month-end-check/) · هل يتطابق رصيد كل شركة مع قوائمها المعتمدة؟
-- [دفعات المورّدين](https://mohammedjawoad.me/ar/field-notes/payment-approvals/) · هل سُدّدت الفواتير المحددة في طلب الدفع؟
+| Project | English | العربية |
+| --- | --- | --- |
+| SAP Business One | [Production planning at a pharmaceutical factory](https://mohammedjawoad.me/field-notes/pharmaceutical-production-planning/) | [تخطيط الإنتاج في مصنع أدوية](https://mohammedjawoad.me/ar/field-notes/pharmaceutical-production-planning/) |
+| SAP HANA | [Validating 54 financial reports across seven companies](https://mohammedjawoad.me/field-notes/group-financial-reporting/) | [مطابقة 54 تقريراً مالياً لسبع شركات](https://mohammedjawoad.me/ar/field-notes/group-financial-reporting/) |
+| SAP Customer Checkout | [From 27 reports to 20 bilingual workspaces](https://mohammedjawoad.me/field-notes/checkout-finance-operations/) | [من 27 تقريراً إلى 20 مساحة عمل باللغتين](https://mohammedjawoad.me/ar/field-notes/checkout-finance-operations/) |
 
 [ERP case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) · [Ticket system](https://github.com/mohammedjawoad-sketch/sapb1ticketsystem)
